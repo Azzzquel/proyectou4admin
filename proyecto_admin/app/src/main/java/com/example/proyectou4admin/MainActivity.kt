@@ -39,12 +39,14 @@ class MainActivity : AppCompatActivity() {
         }
 
         cardQuejas.setOnClickListener {
-            Toast.makeText(this, "Abriendo: Buzón de Quejas Recibidas", Toast.LENGTH_SHORT).show()
+            val intent = Intent(this, QuejasAdminActivity::class.java)
+            startActivity(intent)
             // Aquí agregaremos el Intent hacia QuejasAdminActivity en el futuro
         }
 
         cardObjetos.setOnClickListener {
-            Toast.makeText(this, "Abriendo: Control de Objetos Perdidos", Toast.LENGTH_SHORT).show()
+            val intent = Intent(this, ObjetosPerdidosAdminActivity::class.java)
+            startActivity(intent)
             // Aquí agregaremos el Intent hacia ObjetosAdminActivity en el futuro
         }
     }

@@ -15,6 +15,10 @@
         android:theme="@style/Theme.ProyectoU4Admin"
         tools:targetApi="34">
         <activity
+            android:name=".QuejasAdminActivity"/>
+        <activity
+            android:name=".ObjetosPerdidosAdminActivity"/>
+        <activity
             android:name=".BibliotecaAdminActivity"
             android:exported="false" />
         <activity
