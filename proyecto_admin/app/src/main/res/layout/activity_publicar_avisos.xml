@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gris_fondo">
+
+    <View
+        android:id="@+id/viewAvisosHeader"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:background="@color/principal_rojo"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvAvisosTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Muro de Avisos e Información"
+        android:textColor="@color/principal_blanco"
+        android:textSize="18sp"
+        android:fontFamily="sans-serif-medium"
+        app:layout_constraintBottom_toBottomOf="@id/viewAvisosHeader"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/viewAvisosHeader"
+        tools:ignore="HardcodedText" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/viewAvisosHeader">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="@color/principal_blanco"
+                android:layout_marginBottom="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:id="@+id/tvFormStatus"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Crear Nuevo Anuncio"
+                        android:textColor="@color/principal_rojo"
+                        android:fontFamily="sans-serif-medium"
+                        android:textSize="14sp"
+                        android:layout_marginBottom="12dp"
+                        tools:ignore="HardcodedText" />
+
+                    <EditText
+                        android:id="@+id/etAvisoTitulo"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:hint="Título del aviso"
+                        android:background="@android:color/transparent"
+                        android:textSize="15sp"
+                        android:textColor="@color/gris_texto"
+                        android:inputType="textCapSentences"
+                        tools:ignore="Autofill,FeedbackTrait,HardcodedText" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/gris_borde" android:layout_marginBottom="12dp"/>
+
+                    <EditText
+                        android:id="@+id/etAvisoContenido"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:minHeight="60dp"
+                        android:hint="¿Qué quieres anunciar hoy? (Estilo Classroom)"
+                        android:background="@android:color/transparent"
+                        android:gravity="top"
+                        android:textSize="14sp"
+                        android:textColor="@color/gris_texto"
+                        android:inputType="textMultiLine"
+                        tools:ignore="Autofill,HardcodedText" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/gris_borde" android:layout_marginBottom="12dp"/>
+
+                    <EditText
+                        android:id="@+id/etAvisoImagen"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:hint="URL de la imagen (Opcional)"
+                        android:background="@android:color/transparent"
+                        android:textSize="13sp"
+                        android:textColor="@color/gris_texto"
+                        android:inputType="textUri"
+                        tools:ignore="Autofill,FeedbackTrait,HardcodedText" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/gris_borde" android:layout_marginBottom="12dp"/>
+
+                    <EditText
+                        android:id="@+id/etAvisoLink"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:hint="Enlace web externo (Opcional)"
+                        android:background="@android:color/transparent"
+                        android:textSize="13sp"
+                        android:textColor="@color/gris_texto"
+                        android:inputType="textUri"
+                        tools:ignore="Autofill,FeedbackTrait,HardcodedText" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/gris_borde" android:layout_marginBottom="16dp"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <Button
+                            android:id="@+id/btnGuardarAviso"
+                            android:layout_width="0dp"
+                            android:layout_height="48dp"
+                            android:layout_weight="1"
+                            android:text="PUBLICAR"
+                            android:backgroundTint="@color/principal_rojo"
+                            android:textColor="@color/principal_blanco"
+                            app:cornerRadius="8dp"
+                            tools:ignore="HardcodedText" />
+
+                        <Button
+                            android:id="@+id/btnCancelarEdicion"
+                            android:layout_width="wrap_content"
+                            android:layout_height="48dp"
+                            android:text="Cancelar"
+                            android:backgroundTint="@color/gris_borde"
+                            android:textColor="@color/gris_texto"
+                            android:layout_marginStart="8dp"
+                            android:visibility="gone"
+                            app:cornerRadius="8dp"
+                            tools:ignore="HardcodedText" />
+                    </LinearLayout>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Anuncios Publicados"
+                android:textColor="@color/gris_texto"
+                android:fontFamily="sans-serif-medium"
+                android:textSize="14sp"
+                android:layout_marginBottom="8dp"
+                android:layout_marginStart="4dp"
+                tools:ignore="HardcodedText" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvAvisosAdmin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:listitem="@android:layout/simple_list_item_2"/>
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
